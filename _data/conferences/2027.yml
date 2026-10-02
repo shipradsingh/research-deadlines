@@ -53,7 +53,7 @@
 # [ ] SC
 # [ ] PACT
 # [ ] ISMM
-# [-] DAC
+# [x] DAC
 # [-] DATE
 # [ ] CAL
 # [ ] FPGA
@@ -62,7 +62,7 @@
 
 # [ML]
 # [ ] ECCV
-# [ ] CVPR
+# [x] CVPR
 # [x] ICLR
 # [ ] ICML
 # [ ] NeurIPS
@@ -230,14 +230,28 @@
 - title: DAC
   year: 2027
   id: dac27
-  link: https://dac.com/events/dac-2027
-  deadline: '2026-11-18 16:59:59'
-  timezone: UTC-7
+  link: https://dac.com/2027/program/research-manuscript-submissions
+  abstract_deadline: '2026-11-11 17:00:00'
+  deadline: '2026-11-18 17:00:00'
+  timezone: UTC-8
   place: San Jose, CA, USA
-  date: July 10-16, 2027
-  start: 2027-07-10
-  end: 2027-07-16
-  sub: [ ARCH, SYS, TBD ]
+  date: July 11-14, 2027
+  start: 2027-07-11
+  end: 2027-07-14
+  sub: [ ARCH, SYS ]
+
+- title: CVPR
+  year: 2027
+  id: cvpr27
+  link: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
+  abstract_deadline: '2026-11-10 23:59:59'
+  deadline: '2026-11-16 23:59:59'
+  timezone: AoE
+  place: Seattle, WA, USA
+  date: June 20-25, 2027
+  start: 2027-06-20
+  end: 2027-06-25
+  sub: [ ML ]
 
 - title: ICLR
   year: 2027
