@@ -43,7 +43,7 @@
 # [#] VLDB # montly, add if needed
 
 # [Arch]
-# [-] ISCA
+# [x] ISCA
 # [x] HPCA
 # [ ] MICRO
 # [ ] ICS
@@ -106,12 +106,15 @@
 - title: ISCA
   year: 2027
   id: isca27
-  link: https://www.iscaconf.org/isca2027/submit/papers.php
-  deadline: "2026-11-17 23:59:59"
+  link: https://www.iscaconf.org/isca2027/submit/callforpapers.php
+  abstract_deadline: "2026-11-09 23:59:59"
+  deadline: "2026-11-16 23:59:59"
   timezone: UTC-12
-  place: TBD
-  date: TBD
-  sub: [ ARCH, TBD ]
+  place: Atlanta, GA, USA
+  date: June 5-9, 2027
+  start: 2027-06-05
+  end: 2027-06-09
+  sub: [ ARCH ]
 
 - title: HPCA
   year: 2027
