@@ -21,7 +21,7 @@ Contributions are very welcome! Please submit Pull Requests to the [casys-kaist/
 
 **Adding/Updating Conferences:**
 - Add or edit the relevant YAML file under the **`./_data/conferences/`** directory, e.g., **`./_data/conferences/2026.yml`**. Use the year of the conference date, not the submission deadline year.
-- **Using the TBD (To Be Determined) Approach:** When adding a conference whose Call for Papers (CFP) has not yet been released, please add it using projected dates (e.g., based on the previous year) and include a `tba: true` flag (or your chosen indicator for TBD status) in the YAML entry. This allows us to tentatively track upcoming deadlines even before official announcements. Once the official CFP is released, please update the entry with the correct dates and details, and remove the `tba: true` flag.
+- **Using the TBD (To Be Determined) Approach:** When adding a conference whose Call for Papers (CFP) has not yet been released, please add it using projected dates (e.g., based on the previous year) and add `TBD` to its `sub` list (e.g., `sub: [ SYS, TBD ]`). Use `TBD` for `place` and `date` if they are unknown. TBD entries are shown in the "To be determined" category and can be filtered out on the site. Once the official CFP is released, please update the entry with the correct dates and details, and remove `TBD` from `sub`.
 - Please do not remove past conferences, as they are kept for reference.
 **Adding Conference Types:**
 - Edit the **`./_data/types.yml`** file.
@@ -44,9 +44,8 @@ Contributions are very welcome! Please submit Pull Requests to the [casys-kaist/
   paperslink: link-to-full-paper-list.com # Optional
   pwclink: link-to-papers-with-code.com # Optional
   hindex: 100.0 # Optional, h5-index from Google Scholar
-  sub: SP # Conference category/type from types.yml
+  sub: [ SYS ] # Conference categories from types.yml; add TBD if the CFP is not out yet
   note: Important # Optional note
-  tba: true # Optional: Use this flag if the CFP is not out yet (see Contributing section)
 ```
 ## Related Projects & Original Forks
 
