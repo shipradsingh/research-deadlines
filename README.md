@@ -1,83 +1,47 @@
-# AI Deadlines (KAIST CASYS Fork)
+# Research Deadlines
 
-This is a fork of the original [ai-deadlines](https://github.com/abhshkdz/ai-deadlines) project, created by [Abhishek Das (abhshkdz)](https://github.com/abhshkdz).
-This version is maintained by the [Computer Architecture and Systems Laboratory (CASYS) at KAIST](https://casys.kaist.ac.kr/).
+Personal conference tracker for quantum error correction, quantum computing, architecture, FPGA/hardware, AI, and systems/HPC. Based on the MIT-licensed KAIST CASYS fork of AI Deadlines; the original license is retained.
 
-Countdown timers to keep track of a bunch of CV/NLP/ML/RO/Systems conference deadlines relevant to KAIST CASYS.
+Site: https://shipradsingh.github.io/research-deadlines/
 
-## Local Development Setup
+## Run locally
 
-```bash
-git clone https://github.com/casys-kaist/casys-kaist.github.io.git
-cd casys-kaist.github.io
-bundle add jekyll
-bundle exec jekyll serve
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests
+.venv/bin/python scripts/build.py
+.venv/bin/python -m http.server 8765 --directory dist
 ```
 
+`tracker/` contains the new static interface. Original CASYS/Jekyll files are preserved for attribution and upstream comparisons, but only `dist/` is deployed. No Jekyll dependency is required.
 
-## Contributing
+## Data policy
 
-Contributions are very welcome! Please submit Pull Requests to the [casys-kaist/casys-kaist.github.io](https://github.com/casys-kaist/casys-kaist.github.io/) repository.
+`_data/conferences/` and `tracker/ai-upstream.yml` are upstream snapshots, imported as unverified or estimated. `tracker/verified.json` is the reviewed database and takes precedence. Every verified entry needs an official source, check date, track-specific identifier, deadline type, local datetime, and timezone. Unannounced deadlines stay unknown. Do not use conference dates as submission dates. Do not infer midnight when a CFP omits the time. Add independently announced workshop deadlines as separate entries, rather than copying the parent conference deadline.
 
-**Adding/Updating Conferences:**
-- Add or edit the relevant YAML file under the **`./_data/conferences/`** directory, e.g., **`./_data/conferences/2026.yml`**. Use the year of the conference date, not the submission deadline year.
-- **Using the TBD (To Be Determined) Approach:** When adding a conference whose Call for Papers (CFP) has not yet been released, please add it using projected dates (e.g., based on the previous year) and add `TBD` to its `sub` list (e.g., `sub: [ SYS, TBD ]`). Use `TBD` for `place` and `date` if they are unknown. TBD entries are shown in the "To be determined" category and can be filtered out on the site. Once the official CFP is released, please update the entry with the correct dates and details, and remove `TBD` from `sub`.
-- Please do not remove past conferences, as they are kept for reference.
-**Adding Conference Types:**
-- Edit the **`./_data/types.yml`** file.
+The first version includes the requested conference catalog and verified QEC, QIP, ICML, and ISCA main/industry editions. Other dates await verification. USENIX ATC is historical and is not treated as an upcoming conference. New editions, workshop calls, and CFP URLs require reviewer additions; automated monitoring cannot discover every new conference site.
 
+The daily workflow checks linked official sources and CASYS/AI Deadlines upstream data. Changed pages and failed requests are recorded in `monitor-report.json` and the workflow's `source-review-report` artifact. Reviewers must inspect these and edit `tracker/verified.json`; detection does not automatically certify or overwrite deadlines. The `monitor-state` branch retains hashes and email deduplication keys. Monitoring a newly added URL establishes a baseline; changes are reported on subsequent runs. Page changes can be unrelated to deadlines.
 
-**Data Format Example:**
-```yaml
-- title: BestConf
-  year: 2022
-  id: bestconf22  # title as lower case + last two digits of year
-  full_name: Best Conference for Anything  # full conference name
-  link: link-to-website.com
-  deadline: 'YYYY-MM-DD HH:SS' # Use 24-hour format, inside quotes
-  abstract_deadline: 'YYYY-MM-DD HH:SS' # Optional, inside quotes
-  timezone: Asia/Seoul # Reference: https://momentjs.com/timezone/
-  place: Incheon, South Korea
-  date: September, 18-22, 2022 # Conference dates
-  start: 'YYYY-MM-DD' # Conference start date, inside quotes
-  end: 'YYYY-MM-DD' # Conference end date, inside quotes
-  paperslink: link-to-full-paper-list.com # Optional
-  pwclink: link-to-papers-with-code.com # Optional
-  hindex: 100.0 # Optional, h5-index from Google Scholar
-  sub: [ SYS ] # Conference categories from types.yml; add TBD if the CFP is not out yet
-  note: Important # Optional note
-```
-## Related Projects & Original Forks
+## Calendars and watchlists
 
-This list includes other forks and related deadline projects, primarily from the ecosystem around the original `aideadlin.es`:
+Subscribe using `https://shipradsingh.github.io/research-deadlines/deadlines.ics` or `tailcut.ics`. These include verified entries only, stable event IDs, UTC timestamps, and display alarms at 60/30/14/7/1 days. Subscription polling intervals and support for imported alarms differ by calendar app: verify notifications in Outlook/Apple/Google. A downloaded watchlist is a snapshot, not a live subscription. Personal watchlists stay in browser localStorage and do not sync between devices.
 
-  - [geodeadlin.es][3] by @LukasMosser
-  - [neuro-deadlines][4] by @tbryn
-  - [ai-challenge-deadlines][5] by @dieg0as
-  - [CV-oriented ai-deadlines (with an emphasis on medical images)][8] by @duducheng
-  - [es-deadlines (Embedded Systems, Computer Architecture, and Cyber-physical Systems)][9] by @AlexVonB and @k0nze
-  - [2019-2020 International Conferences in AI, CV, DM, NLP and Robotics][10] by @JackieTseng
-  - [ccf-deadlines][11] by @ccfddl
-  - [netdeadlines.com][12] by @albertgranalcoz
-  - [ad-deadlines.com][13] by @daniel-bogdoll
-  - [sec-deadlines.github.io/ (Security and Privacy)][14] by @clementfung
-  - [pythondeadlin.es][15] by @jesperdramsch
+## Email activation
 
-## License
+The workflow runs daily at 14:17 UTC (07:17 MST / 08:17 MDT), subject to GitHub scheduling delays. It sends reminders for all verified deadlines at 60/30/14/7/1 calendar days before the UTC deadline. Set `EMAIL_COLLECTION: tailcut` in the workflow to limit email to TailCut.
 
-This project is licensed under the MIT License. See the [LICENSE](https://www.google.com/search?q=LICENSE) file for details.
-This license is inherited from the original [abhshkdz/ai-deadlines](https://github.com/abhshkdz/ai-deadlines) project.
+The recipient is configured using the `EMAIL_TO` GitHub Actions secret. To activate delivery, a sender with SMTP submission enabled is required. In **Settings → Secrets and variables → Actions**, add:
 
-It uses icons from [IcoMoon Icons](https://icomoon.io/#icons-icomoon), licensed under [GPL](http://www.gnu.org/licenses/gpl.html) / [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/).
+- `SMTP_HOST`
+- `SMTP_PORT` (typically 587; this implementation requires STARTTLS)
+- `SMTP_USER`
+- `SMTP_PASSWORD` (an app password or SMTP service credential, never a university account password)
+- `EMAIL_FROM` (a sender authorized by that service)
 
-[3]: https://github.com/LukasMosser/geo-deadlines
-[4]: https://github.com/tbryn/neuro-deadlines
-[5]: https://github.com/dieg0as/ai-challenge-deadlines
-[8]: https://m3dv.github.io/ai-deadlines/
-[9]: https://ekut-es.github.io/es-deadlines/
-[10]: https://jackietseng.github.io/conference_call_for_paper/conferences.html
-[11]: https://ccfddl.github.io/
-[12]: https://netdeadlines.com/
-[13]: https://ad-deadlines.com/
-[14]: https://sec-deadlines.github.io/
-[15]: https://pythondeadlin.es/
+A university inbox can receive messages without using the university as the sender. If university SMTP disallows password authentication, use an approved transactional sender. Do not paste credentials into chat or commit them. Missing sender secrets cause an explicit “Email not activated” log entry; they do not stop publishing. No email is sent until a reminder is due. Deduplication is durable, but a failure after SMTP delivery and before state persistence could cause a duplicate. Scheduled workflows may be disabled on inactive public repositories; check Actions health periodically.
+
+## Deployment
+
+The `.github/workflows/tracker.yml` workflow runs on pushes to `gh-pages`, manual dispatch, and a daily schedule. Enable GitHub Pages with source **GitHub Actions**. Only static public conference information is published; recipient and SMTP credentials remain secrets. The workflow tests UTC/AoE/DST conversion and calendar inclusion/formatting before building. GitHub Actions free-tier quotas and platform availability apply.

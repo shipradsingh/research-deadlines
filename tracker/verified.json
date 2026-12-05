@@ -1,0 +1,177 @@
+[
+  {
+    "id": "qec2027-main",
+    "name": "QEC",
+    "label": "QEC",
+    "year": 2027,
+    "category": "Quantum Error Correction",
+    "status": "verified",
+    "source": "https://qec-conference.org/2027/call/",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "talk",
+        "local": "2027-01-22 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Official talk deadline; full call forthcoming. AoE is UTC-12."
+  },
+  {
+    "id": "qip2027-main",
+    "name": "QIP",
+    "label": "QIP",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "status": "verified",
+    "source": "https://qipconference.org/2027/call/",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2026-09-28 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "talk",
+        "local": "2026-10-05 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "poster",
+        "local": "2026-12-04 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Talk and poster submissions are separate; talk registration required by abstract deadline. All three deadlines have passed as of Dec 5 afternoon MST."
+  },
+  {
+    "id": "isca2027-main",
+    "name": "ISCA",
+    "label": "ISCA",
+    "year": 2027,
+    "category": "Computer Architecture",
+    "status": "verified",
+    "source": "https://www.iscaconf.org/isca2027/submit/callforpapers.php",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2026-11-09 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "paper",
+        "local": "2026-11-16 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Official CFP distinguishes main and industry tracks; do not present industry dates as main-track deadlines."
+  },
+  {
+    "id": "isca2027-industry",
+    "name": "ISCA",
+    "label": "ISCA \u00b7 Industry",
+    "year": 2027,
+    "category": "Computer Architecture",
+    "status": "verified",
+    "source": "https://www.iscaconf.org/isca2027/submit/callforpapers.php",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2026-12-06 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "paper",
+        "local": "2026-12-13 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Official CFP distinguishes main and industry tracks; do not present industry dates as main-track deadlines."
+  },
+  {
+    "id": "icml2027-main",
+    "name": "ICML",
+    "label": "ICML",
+    "year": 2027,
+    "category": "AI and Machine Learning",
+    "status": "verified",
+    "source": "https://icml.cc/Conferences/2027/CallForPapers",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2027-01-14 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "paper",
+        "local": "2027-01-22 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "No separate supplementary-material deadline. CFP mentions forthcoming submission-process updates by Dec 15, 2026."
+  },
+  {
+    "id": "qce2027-main",
+    "name": "QCE",
+    "label": "QCE",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "status": "unknown",
+    "source": "https://qce.quantum.ieee.org/2026/",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official homepage announces Oct 10\u201315, 2027 in Raleigh, but no 2027 submission deadlines found. Do not reuse 2026 deadlines or its apparent 2027 registration typo."
+  },
+  {
+    "id": "tqc2027-main",
+    "name": "TQC",
+    "label": "TQC",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "status": "unknown",
+    "source": "https://tqc-conference.org/2026/2027/",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "2027 Grenoble edition announced; no verified submission deadline found. Do not reuse 2026 talk deadline."
+  },
+  {
+    "id": "qctip2027-main",
+    "name": "QCTiP",
+    "label": "QCTiP",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "status": "unknown",
+    "source": "https://2027.qctip.com/submission",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official 2027 submission page says submissions will open soon; no date or timezone published."
+  },
+  {
+    "id": "qsw2027-main",
+    "name": "QSW",
+    "label": "QSW",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "status": "unknown",
+    "source": "https://services.conferences.computer.org/2026/qsw/",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Only official 2026 conference page located; 2027 edition submission deadline not verified."
+  },
+  {
+    "id": "qcs2027-main",
+    "name": "QCS",
+    "label": "QCS",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "status": "unknown",
+    "source": "https://sites.google.com/view/qcs2027/home",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official QCS 2027 site announces June 10\u201311, 2027 at FCRC in Atlanta; no submission deadline published on the located homepage."
+  }
+]

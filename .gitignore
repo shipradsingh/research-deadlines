@@ -4,3 +4,7 @@ vendor
 .vscode
 .DS_Store
 .idea
+.venv/
+dist/
+__pycache__/
+monitor-state.json
