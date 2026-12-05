@@ -14,8 +14,8 @@ def utc(value,tz):
     zone=timezone(timedelta(hours=(1 if m[1]=='+' else -1)*int(m[2]),minutes=(1 if m[1]=='+' else -1)*int(m[3] or 0))) if m else ZoneInfo(tz)
     return dt.replace(tzinfo=zone).astimezone(timezone.utc).isoformat()
 def escape(s): return str(s).replace('\\','\\\\').replace('\n','\\n').replace(';','\\;').replace(',','\\,')
-def calendar(rows):
-    lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Research Deadlines//EN','CALSCALE:GREGORIAN','X-WR-CALNAME:Research Deadlines']
+def calendar(rows, name="Research Deadlines"):
+    lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Research Deadlines//EN','CALSCALE:GREGORIAN',f'X-WR-CALNAME:{escape(name)}']
     for r in rows:
         if r['status']!='verified': continue
         for d in r['deadlines']:
@@ -66,7 +66,20 @@ def build():
     for file in (ROOT/'tracker').glob('*'):
         if file.suffix in ('.html','.js','.css'): shutil.copy(file,out/file.name)
     (out/'data.json').write_text(json.dumps({'built_at':datetime.now(timezone.utc).isoformat(),'conferences':data},indent=2))
-    for name,subset in [('deadlines',data),('tailcut',[r for r in data if r['tailcut']])]: (out/(name+'.ics')).write_bytes(calendar(subset).encode())
+    # Keep the old project-specific feed working for existing subscribers.
+    (out/'deadlines.ics').write_bytes(calendar(data).encode())
+    (out/'tailcut.ics').write_bytes(calendar([r for r in data if r['tailcut']]).encode())
+    subject_feeds = {
+        'quantum': ('Quantum computing and QEC', {'Quantum Error Correction', 'Quantum Computing'}),
+        'qec': ('Quantum error correction', {'Quantum Error Correction'}),
+        'architecture': ('Computer architecture', {'Computer Architecture'}),
+        'hardware': ('Hardware and FPGA', {'Hardware and FPGA'}),
+        'ai': ('AI and machine learning', {'AI and Machine Learning'}),
+        'systems': ('Systems and HPC', {'Systems and HPC'}),
+    }
+    for slug, (label, categories) in subject_feeds.items():
+        subset = [r for r in data if r['category'] in categories]
+        (out/(slug+'.ics')).write_bytes(calendar(subset, 'Research Deadlines - '+label).encode())
     (out/'.nojekyll').touch()
     print(f'Built {len(data)} editions; {sum(r["status"]=="verified" for r in data)} verified.')
 if __name__=='__main__': build()

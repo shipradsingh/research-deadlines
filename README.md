@@ -26,7 +26,7 @@ The daily workflow checks linked official sources and CASYS/AI Deadlines upstrea
 
 ## Calendars and watchlists
 
-Subscribe using `https://shipradsingh.github.io/research-deadlines/deadlines.ics` or `tailcut.ics`. These include verified entries only, stable event IDs, UTC timestamps, and display alarms at 60/30/14/7/1 days. Subscription polling intervals and support for imported alarms differ by calendar app: verify notifications in Outlook/Apple/Google. A downloaded watchlist is a snapshot, not a live subscription. Personal watchlists stay in browser localStorage and do not sync between devices.
+Subscribe using the calendar selector on the website. Live feeds are `deadlines.ics` (all), `quantum.ics` (quantum computing and QEC), `qec.ics`, `architecture.ics`, `hardware.ics`, `ai.ics`, and `systems.ics`. The old project-specific feed remains available for existing subscriptions. These include verified entries only, stable event IDs, UTC timestamps, and display alarms at 60/30/14/7/1 days. Subscription polling intervals and support for imported alarms differ by calendar app: verify notifications in Outlook/Apple/Google. A downloaded watchlist is a snapshot, not a live subscription. Personal watchlists stay in browser localStorage and do not sync between devices.
 
 ## Email activation
 
