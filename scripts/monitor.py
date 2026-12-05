@@ -15,6 +15,7 @@ def main():
  state_path=ROOT/'monitor-state.json';state=json.loads(state_path.read_text()) if state_path.exists() else {};old=state.get('sources',{})
  data=json.loads((ROOT/'dist/data.json').read_text())['conferences']
  urls={r['source'] for r in data if r['source'].startswith('https://')}
+ urls.add("https://www.asplos-conference.org/")
  urls.update(['https://raw.githubusercontent.com/casys-kaist/casys-kaist.github.io/gh-pages/_data/conferences/2027.yml','https://raw.githubusercontent.com/abhshkdz/ai-deadlines/gh-pages/_data/conferences.yml'])
  changes=[];new={}
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
