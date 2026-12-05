@@ -20,7 +20,7 @@ def calendar(rows, name="Research Deadlines"):
         if r['status']!='verified': continue
         for d in r['deadlines']:
             stamp=datetime.fromisoformat(d['utc']).strftime('%Y%m%dT%H%M%SZ')
-            lines += ['BEGIN:VEVENT',f"UID:{r['id']}-{d['kind']}@research-deadlines",f"DTSTAMP:{r['verified_on'].replace('-','')}T000000Z",f'DTSTART:{stamp}',f"SUMMARY:{escape(r['label'])} {r['year']} — {d['kind']}",f"DESCRIPTION:{escape(r['source'])}",f"URL:{r['source']}"]
+            lines += ['BEGIN:VEVENT',f"UID:{r.get('calendar_id',r['id'])}-{d['kind']}@research-deadlines",f"DTSTAMP:{r['verified_on'].replace('-','')}T000000Z",f'DTSTART:{stamp}',f"SUMMARY:{escape(r['label'])} {r['year']} — {d['kind']}",f"DESCRIPTION:{escape(r['source'])}",f"URL:{r['source']}"]
             for days in (60,30,14,7,1): lines += ['BEGIN:VALARM',f'TRIGGER:-P{days}D','ACTION:DISPLAY',f"DESCRIPTION:{escape(r['name'])} deadline in {days} days",'END:VALARM']
             lines += ['END:VEVENT']
     lines+=['END:VCALENDAR']
@@ -61,10 +61,30 @@ def build():
         assert r['status']!='verified' or (r['source'].startswith('https://') and r['verified_on'] and r['deadlines'])
         for d in r['deadlines']: d['utc']=utc(d['local'],d['timezone'])
         r['tailcut']=r['name'] in TAIL; rows[r['id']]=r
+    # Independent tracks never replace their parent conference or other tracks.
+    extra=ROOT/'tracker/opportunities.json'
+    for r in json.loads(extra.read_text()) if extra.exists() else []:
+        assert r['opportunity_type'] in ('workshop','poster')
+        assert r['parent'] and r['category'] in GROUPS and r['id'] not in rows
+        assert r['status']!='verified' or (r['source'].startswith('https://') and r['verified_on'] and r['deadlines'])
+        for d in r['deadlines']: d['utc']=utc(d['local'],d['timezone'])
+        r['tailcut']=r['name'] in TAIL or r['parent'] in TAIL
+        rows[r['id']]=r
+    for r in rows.values():
+        r.setdefault('opportunity_type','workshop' if r['name'] in ('QCCC','QEC workshops') else 'conference')
     data=sorted(rows.values(),key=lambda x:(x['year'],x['name']))
     out=ROOT/'dist'; out.mkdir(exist_ok=True)
     for file in (ROOT/'tracker').glob('*'):
         if file.suffix in ('.html','.js','.css'): shutil.copy(file,out/file.name)
+    import hashlib
+    html_path=out/'index.html'
+    html=html_path.read_text()
+    for asset in ('app.js','style.css'):
+        path=out/asset
+        if path.exists():
+            version=hashlib.sha256(path.read_bytes()).hexdigest()[:12]
+            html=html.replace('"'+asset+'"','"'+asset+'?v='+version+'"')
+    html_path.write_text(html)
     (out/'data.json').write_text(json.dumps({'built_at':datetime.now(timezone.utc).isoformat(),'conferences':data},indent=2))
     # Keep the old project-specific feed working for existing subscribers.
     (out/'deadlines.ics').write_bytes(calendar(data).encode())

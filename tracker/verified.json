@@ -36,14 +36,9 @@
         "kind": "talk",
         "local": "2026-10-05 23:59",
         "timezone": "Etc/GMT+12"
-      },
-      {
-        "kind": "poster",
-        "local": "2026-12-04 23:59",
-        "timezone": "Etc/GMT+12"
       }
     ],
-    "note": "Talk and poster submissions are separate; talk registration required by abstract deadline. All three deadlines have passed as of Dec 5 afternoon MST."
+    "note": "Talk submissions are separate; talk registration required by abstract deadline. Poster submissions are listed separately."
   },
   {
     "id": "isca2027-main",
@@ -71,7 +66,7 @@
   {
     "id": "isca2027-industry",
     "name": "ISCA",
-    "label": "ISCA \u00b7 Industry",
+    "label": "ISCA · Industry",
     "year": 2027,
     "category": "Computer Architecture",
     "status": "verified",
@@ -124,7 +119,7 @@
     "source": "https://qce.quantum.ieee.org/2026/",
     "verified_on": "2026-12-05",
     "deadlines": [],
-    "note": "Official homepage announces Oct 10\u201315, 2027 in Raleigh, but no 2027 submission deadlines found. Do not reuse 2026 deadlines or its apparent 2027 registration typo."
+    "note": "Official homepage announces Oct 10–15, 2027 in Raleigh, but no 2027 submission deadlines found. Do not reuse 2026 deadlines or its apparent 2027 registration typo."
   },
   {
     "id": "tqc2027-main",
@@ -172,7 +167,7 @@
     "source": "https://sites.google.com/view/qcs2027/home",
     "verified_on": "2026-12-05",
     "deadlines": [],
-    "note": "Official QCS 2027 site announces June 10\u201311, 2027 at FCRC in Atlanta; no submission deadline published on the located homepage."
+    "note": "Official QCS 2027 site announces June 10–11, 2027 at FCRC in Atlanta; no submission deadline published on the located homepage."
   },
   {
     "id": "fccm2027-main",
@@ -276,7 +271,7 @@
   {
     "id": "aistats2027-journal-to-conference",
     "name": "AISTATS",
-    "label": "AISTATS \u00b7 Journal To Conference",
+    "label": "AISTATS · Journal To Conference",
     "year": 2027,
     "category": "AI and Machine Learning",
     "status": "verified",
@@ -289,7 +284,9 @@
         "timezone": "Etc/GMT+12"
       }
     ],
-    "note": "Journal-to-conference track only: eligible papers already accepted/published in listed journals. End-of-day AoE confirmed by official ACGuidelines page. Not a new-paper submission deadline."
+    "note": "Journal-to-conference track only: eligible papers already accepted/published in listed journals. End-of-day AoE confirmed by official ACGuidelines page. Not a new-paper submission deadline.",
+    "opportunity_type": "poster",
+    "parent": "AISTATS"
   },
   {
     "id": "uai2027-main",

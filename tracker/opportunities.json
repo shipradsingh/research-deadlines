@@ -1,0 +1,158 @@
+[
+  {
+    "id": "haisys2027-workshop",
+    "name": "HAISys",
+    "label": "HAISys: Heterogeneous AI Systems",
+    "year": 2027,
+    "category": "Computer Architecture",
+    "opportunity_type": "workshop",
+    "parent": "ASPLOS",
+    "source": "https://easychair.org/cfp/haisys-2027",
+    "status": "estimated",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "paper",
+        "local": "2027-01-29 23:59",
+        "timezone": "AoE"
+      }
+    ],
+    "note": "Organizer CFP marks these dates provisional. Planned opening December 7, 2026. Research papers up to 6 pages; work in progress up to 4; systems abstracts up to 2. Check the CFP before submitting.",
+    "opens_on": "2026-12-07"
+  },
+  {
+    "id": "isc2027-research-poster",
+    "name": "ISC Research Posters",
+    "label": "ISC Research Posters",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "opportunity_type": "poster",
+    "parent": "ISC High Performance",
+    "source": "https://isc-hpc.com/submissions/research-poster/",
+    "status": "unknown",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official call is open; exact cutoff time and timezone not stated. Short abstract up to 250 words, extended abstract up to 1000 words, and draft poster required.",
+    "announced_date": "2027-01-20"
+  },
+  {
+    "id": "isc2027-project-poster",
+    "name": "ISC Project Posters",
+    "label": "ISC Project Posters",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "opportunity_type": "poster",
+    "parent": "ISC High Performance",
+    "source": "https://isc-hpc.com/submissions/project-poster/",
+    "status": "unknown",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official call is open for ongoing or emerging collaborative projects. Exact cutoff time and timezone not stated.",
+    "announced_date": "2027-01-20"
+  },
+  {
+    "id": "hpcasia2027-poster-r2",
+    "name": "HPCAsia Posters",
+    "label": "HPCAsia Posters: Round 2",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "opportunity_type": "poster",
+    "parent": "HPCAsia",
+    "source": "https://www.hpcasia2027.org/2027/pages_submission/schedule.vm",
+    "status": "verified",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "poster",
+        "local": "2026-12-27 23:59",
+        "timezone": "AoE"
+      }
+    ],
+    "note": "Second-round poster call: https://www.hpcasia2027.org/2027/pages_submission/call_for_posters.vm . Official schedule explicitly specifies 11:59 PM AoE. Includes architecture, accelerators, and quantum/HPC algorithms."
+  },
+  {
+    "id": "itw2027-poster",
+    "name": "ITW Recent Results",
+    "label": "ITW Recent Results Posters",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "opportunity_type": "poster",
+    "parent": "IEEE ITW",
+    "source": "https://www.itsoc.org/news/ieee-itw-2027-munich-plenary-speakers-and-call-recent-results",
+    "status": "verified",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "poster",
+        "local": "2027-02-14 23:59",
+        "timezone": "AoE"
+      }
+    ],
+    "note": "Open call for information theory and related areas. One-page abstract up to 2500 characters. No formal peer review or conference proceedings."
+  },
+  {
+    "id": "energyhpc2027-poster",
+    "name": "Energy HPC & AI Posters",
+    "label": "Energy HPC & AI Posters and Lightning Talks",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "opportunity_type": "poster",
+    "parent": "Energy HPC & AI Conference",
+    "source": "https://kenkennedy.rice.edu/energyhpc-ai-participation",
+    "status": "unknown",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official call is open. Exact cutoff time and timezone not stated.",
+    "announced_date": "2026-12-09"
+  },
+  {
+    "id": "ccgrid2027-poster",
+    "name": "CCGrid Posters",
+    "label": "CCGrid Poster Papers",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "opportunity_type": "poster",
+    "parent": "CCGrid",
+    "source": "https://hpcclab.org/ccgrid27-call-for-posters/",
+    "status": "unknown",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Two to four pages; accepted papers appear in the companion proceedings. Exact cutoff time and timezone not stated.",
+    "announced_date": "2027-02-15"
+  },
+  {
+    "id": "sensys2027-poster",
+    "name": "SenSys Posters",
+    "label": "SenSys Posters and Demos",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "opportunity_type": "poster",
+    "parent": "SenSys",
+    "source": "https://sensys.acm.org/2027/",
+    "status": "unknown",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Poster and demo deadline is still TBD; not an open submission claim."
+  },
+  {
+    "id": "qip2027-poster",
+    "name": "QIP Posters",
+    "label": "QIP Posters",
+    "year": 2027,
+    "category": "Quantum Computing",
+    "opportunity_type": "poster",
+    "parent": "QIP",
+    "source": "https://qipconference.org/2027/call/",
+    "status": "verified",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "poster",
+        "local": "2026-12-04 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Separate poster submission track. This deadline is historical.",
+    "calendar_id": "qip2027-main"
+  }
+]
