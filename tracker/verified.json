@@ -173,5 +173,157 @@
     "verified_on": "2026-12-05",
     "deadlines": [],
     "note": "Official QCS 2027 site announces June 10\u201311, 2027 at FCRC in Atlanta; no submission deadline published on the located homepage."
+  },
+  {
+    "id": "fccm2027-main",
+    "name": "FCCM",
+    "label": "FCCM",
+    "year": 2027,
+    "category": "Hardware and FPGA",
+    "status": "verified",
+    "source": "https://fccm27.hotcrp.com/",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2027-01-10 23:59:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "HotCRP explicitly gives registration deadline 11:59:59 PM AoE; CFP agrees on date. Paper deadline: 2027-01-17 AoE; exact time not stated. See https://www.fccm.org/call-for-papers-2027/ (excluded from timed calendar until confirmed)."
+  },
+  {
+    "id": "fpga2027-main",
+    "name": "FPGA",
+    "label": "FPGA",
+    "year": 2027,
+    "category": "Hardware and FPGA",
+    "status": "verified",
+    "source": "https://www.isfpga.org/call-for-papers/",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2026-10-01 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "paper",
+        "local": "2026-10-08 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "camera-ready",
+        "local": "2026-12-30 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Main submissions closed. Camera-ready date is for accepted papers only; changed from Dec 15 to Dec 30."
+  },
+  {
+    "id": "fpl2027-main",
+    "name": "FPL",
+    "label": "FPL",
+    "year": 2027,
+    "category": "Hardware and FPGA",
+    "status": "unknown",
+    "source": "https://fpl.org/",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "Official series homepage still points to 2026; 2027 submission date not verified."
+  },
+  {
+    "id": "mlsys2027-main",
+    "name": "MLSys",
+    "label": "MLSys",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "status": "verified",
+    "source": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "paper",
+        "local": "2026-10-30 21:00",
+        "timezone": "UTC"
+      }
+    ],
+    "note": "Official CFP currently says 21:00 UTC, matching homepage 14:00 PDT. Third-party trackers show stale conflicting 20:00 UTC. Submission already closed."
+  },
+  {
+    "id": "aistats2027-main",
+    "name": "AISTATS",
+    "label": "AISTATS",
+    "year": 2027,
+    "category": "AI and Machine Learning",
+    "status": "verified",
+    "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2026-09-29 23:59",
+        "timezone": "Etc/GMT+12"
+      },
+      {
+        "kind": "paper",
+        "local": "2026-10-06 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Main proceedings submissions already closed."
+  },
+  {
+    "id": "aistats2027-journal-to-conference",
+    "name": "AISTATS",
+    "label": "AISTATS \u00b7 Journal To Conference",
+    "year": 2027,
+    "category": "AI and Machine Learning",
+    "status": "verified",
+    "source": "https://virtual.aistats.org/Conferences/2027/CallForJournalTrack",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "poster",
+        "local": "2027-01-18 23:59",
+        "timezone": "Etc/GMT+12"
+      }
+    ],
+    "note": "Journal-to-conference track only: eligible papers already accepted/published in listed journals. End-of-day AoE confirmed by official ACGuidelines page. Not a new-paper submission deadline."
+  },
+  {
+    "id": "uai2027-main",
+    "name": "UAI",
+    "label": "UAI",
+    "year": 2027,
+    "category": "AI and Machine Learning",
+    "status": "unknown",
+    "source": "https://www.auai.org/",
+    "verified_on": "2026-12-05",
+    "deadlines": [],
+    "note": "No official 2027 submission deadline located. February dates on other trackers are projections."
+  },
+  {
+    "id": "osdi2027-main",
+    "name": "OSDI",
+    "label": "OSDI",
+    "year": 2027,
+    "category": "Systems and HPC",
+    "status": "verified",
+    "source": "https://www.usenix.org/conference/osdi27/call-for-papers",
+    "verified_on": "2026-12-05",
+    "deadlines": [
+      {
+        "kind": "abstract",
+        "local": "2026-12-01 17:59",
+        "timezone": "America/New_York"
+      },
+      {
+        "kind": "paper",
+        "local": "2026-12-08 17:59",
+        "timezone": "America/New_York"
+      }
+    ],
+    "note": "Hard deadlines; abstract registration was required by Dec 1. Dec 8 full-paper deadline is upcoming but only useful for already registered abstracts. Official equivalent 22:59 UTC."
   }
 ]
