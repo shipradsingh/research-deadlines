@@ -45,3 +45,18 @@ A university inbox can receive messages without using the university as the send
 ## Deployment
 
 The `.github/workflows/tracker.yml` workflow runs on pushes to `gh-pages`, manual dispatch, and a daily schedule. Enable GitHub Pages with source **GitHub Actions**. Only static public conference information is published; recipient and SMTP credentials remain secrets. The workflow tests UTC/AoE/DST conversion and calendar inclusion/formatting before building. GitHub Actions free-tier quotas and platform availability apply.
+
+## Teams notifications
+
+Teams delivery is independent of email and uses the same 60/30/14/7/1-day schedule. It sends one Adaptive Card per verified deadline, with Mountain Time, official cutoff, CFP link, and track restrictions. `TEAMS_COLLECTION: all` in the workflow can be changed to `tailcut`.
+
+Activation:
+
+1. In Teams, open **Workflows** and create **Post to a chat when a webhook request is received** or the corresponding channel template. Select the intended destination and confirm the Teams connection.
+2. For this GitHub sender, the webhook trigger must support the **Anyone** authentication option. The secret URL authorizes posting through that specific workflow; anyone who obtains it could trigger posts. Keep it confidential. If your organization disallows this option, ask IT for an approved authenticated integration instead; this sender does not implement tenant OAuth.
+3. Copy the generated URL into the GitHub repository's **Settings → Secrets and variables → Actions → New repository secret**, named `TEAMS_WEBHOOK_URL`. Do not put the URL in an issue, chat message, or source file.
+4. Run the tracker workflow manually or wait for the daily run. It sends only when a deadline reaches a configured reminder day. HTTP acceptance does not prove that Teams posted the card: check the Teams workflow run history and destination for end-to-end confirmation. Enable channel/chat notifications in Teams as desired; the webhook does not control personal toast or mobile notification settings.
+
+Delivery deduplication is separate from email. Successful HTTP submissions are recorded after each card. A crash between submission and saved state can still duplicate a card. Workflows are owned by users, so keep their connection active and consider a co-owner for a shared lab channel.
+
+Microsoft setup guide: https://support.microsoft.com/en-gb/workflows/send-messages-in-teams-using-incoming-webhooks

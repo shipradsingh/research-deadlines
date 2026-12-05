@@ -46,6 +46,12 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_COLLECTION: all
         run: python scripts/remind.py
+      - name: Send Teams reminders when configured
+        if: ${{ !cancelled() }}
+        env:
+          TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
+          TEAMS_COLLECTION: all
+        run: python scripts/teams_remind.py
       - name: Persist state
         if: always()
         run: |
