@@ -1,0 +1,244 @@
+{
+  "sources": {
+    "https://2026.eurosys.org/cfp.html": {
+      "hash": "05cf579ef2ab77918495fd417cfeea5d3fee5a7951a67f6034ad766deeedfef7",
+      "checked_at": "2026-12-06T14:19:14.395353+00:00"
+    },
+    "https://2027.cgo.org/track/cgo-2027-workshops-and-tutorials": {
+      "hash": "163a9bda8d6b3309c9b8d729ca73e37d231addc8f3b20fc2d8fa62476539820a",
+      "checked_at": "2026-12-06T14:19:15.026946+00:00"
+    },
+    "https://2027.eurosys.org/cfp.html": {
+      "hash": "f836518083f9958bd5cafbf5dc546fe8da95f608084d5897edb8a6a88a995568",
+      "checked_at": "2026-12-06T14:19:14.404517+00:00"
+    },
+    "https://2027.qctip.com/submission": {
+      "hash": "a5c193363e17f1bed8a77d7958ec327de070c891087bae2df260cb5acc92e2d1",
+      "checked_at": "2026-12-06T14:19:14.385660+00:00"
+    },
+    "https://conf.researchr.org/home/hpca-2027": {
+      "hash": "5c0aa8c3967b9e0a2dcac4335cd3e13cb4cfb46b1d8c06cc05d6073785844714",
+      "checked_at": "2026-12-06T14:19:14.870314+00:00"
+    },
+    "https://conf.researchr.org/home/hpca-cgo-ppopp-cc-2027": {
+      "hash": "16323c1996447345698f8df53610e3360e92f8bd17e3f0e5fc341ffb2294baac",
+      "checked_at": "2026-12-06T14:19:14.845562+00:00"
+    },
+    "https://dac.com/2027/program/research-manuscript-submissions": {
+      "hash": "68580dc44b41d4af9b4feafe4e9468a393cab28e28bb96284a74aac59e06f952",
+      "checked_at": "2026-12-06T14:19:14.658219+00:00"
+    },
+    "https://easychair.org/cfp/haisys-2027": {
+      "hash": "09e25122189400804a20cf63c96c98d0375d73b388947f45ea42c21ca2ddbc07",
+      "checked_at": "2026-12-06T14:19:14.660003+00:00"
+    },
+    "https://fccm27.hotcrp.com/": {
+      "hash": "6cbbae4259a61551ecd3df00e1b47dac4261c1c0a4133dc0e7a6ba6c52244dc8",
+      "checked_at": "2026-12-06T14:19:14.572827+00:00"
+    },
+    "https://fpl.org/": {
+      "hash": "5cf4672fe59be5c6fe23b5420fab49eaa2d5d67272e10efc287b0d2ec4f2106f",
+      "checked_at": "2026-12-06T14:19:14.968477+00:00"
+    },
+    "https://hpca-conf.org/2026/": {
+      "hash": "fb79d69762a18b4205f580884bdb27f13a728597028238c87f3628d54ad28cba",
+      "checked_at": "2026-12-06T14:19:15.520302+00:00"
+    },
+    "https://hpca-conf.org/2027/": {
+      "hash": "190fadcd4b8071c7cb7843f751dc7ec600aff0e74c34b5087d47f1094c0c256e",
+      "checked_at": "2026-12-06T14:19:14.747948+00:00"
+    },
+    "https://hpcasia2027.org/2027/": {
+      "hash": "8d51ae6d19d51bfd4132d12c99bb0be7ce849ca114af565f3b765c4dcd59d1fd",
+      "checked_at": "2026-12-06T14:19:15.842172+00:00"
+    },
+    "https://hpcclab.org/ccgrid27-call-for-posters/": {
+      "hash": "921da4c7cd5ffe442961fd8792982d8086f09b570c3950e5202eac969fdd4ed0",
+      "checked_at": "2026-12-06T14:19:15.033633+00:00"
+    },
+    "https://hpcclab.org/ccgrid27/": {
+      "hash": "fb826008d1bc782dfe4b9078dc0cf83742f4eabd60310635a7dc5aa3e7d672e2",
+      "checked_at": "2026-12-06T14:19:15.098954+00:00"
+    },
+    "https://iclr.cc/Conferences/2027/Dates": {
+      "hash": "3c5aa454127bb35818d5dd4344377a0fd591878a680e9143c6eddeed83fc378b",
+      "checked_at": "2026-12-06T14:19:15.197308+00:00"
+    },
+    "https://icml.cc/Conferences/2026": {
+      "hash": "9b21cafefc29e2ddc7c51685a6c4d809043a2ad09740d735387730912bfc7959",
+      "checked_at": "2026-12-06T14:19:15.217671+00:00"
+    },
+    "https://icml.cc/Conferences/2027/CallForPapers": {
+      "hash": "cc573e99129642d2669a33275abc60a0489574fb44cf121c047e38c34cfdbec0",
+      "checked_at": "2026-12-06T14:19:15.316894+00:00"
+    },
+    "https://isc-hpc.com/submissions/": {
+      "hash": "1a165f04c4de9fa91791010d67acc275225fd7ebd08f122bdc658cb368c4fea6",
+      "checked_at": "2026-12-06T14:19:16.460342+00:00"
+    },
+    "https://isc-hpc.com/submissions/project-poster/": {
+      "hash": "6730d8a5c4c59907b50794fd02f258d67aaa34c36a490e79fb9b5a30060eb868",
+      "checked_at": "2026-12-06T14:19:18.296389+00:00"
+    },
+    "https://isc-hpc.com/submissions/research-poster/": {
+      "hash": "e1d9c7d89095a8bbe44b2aa368b26195019ba866efb74117e2aa50e8c8b03952",
+      "checked_at": "2026-12-06T14:19:18.237488+00:00"
+    },
+    "https://kenkennedy.rice.edu/energyhpc-ai-participation": {},
+    "https://microarch.org/": {
+      "hash": "f82d17fd124d48e1c7b66ac0c81ad49773f0082019cdb41ffab7c94558e67b0a",
+      "checked_at": "2026-12-06T14:19:15.462407+00:00"
+    },
+    "https://microarch.org/micro59/index.php": {
+      "hash": "52fb79af0efa2cd51d89f1552ab7fbb98ddb71a7da566fc25fa6c35f28524323",
+      "checked_at": "2026-12-06T14:19:15.759166+00:00"
+    },
+    "https://mlsys.org/": {
+      "hash": "bf1bfa8bd9799bb95684eb50126cc4c4e095bff578e83446ce6451fdf82402fb",
+      "checked_at": "2026-12-06T14:19:15.775798+00:00"
+    },
+    "https://mlsys.org/Conferences/2027/CallForResearchPapers": {
+      "hash": "ff4ec547c2b21915f6cd1e2415b60921bec14c4c934db1ffd99def3fd3012d4f",
+      "checked_at": "2026-12-06T14:19:15.740846+00:00"
+    },
+    "https://pact2026.github.io/submit": {
+      "hash": "d89901ac7e5df3c4a859be289ec2414ed6044d199954a71a6f2dd6283f1674ac",
+      "checked_at": "2026-12-06T14:19:15.771104+00:00"
+    },
+    "https://qce.quantum.ieee.org/2026/": {
+      "hash": "3c605be512d1cd312bd9fb7547cab7c37135a1afd220a1b540360e7b680f2d14",
+      "checked_at": "2026-12-06T14:19:16.028557+00:00"
+    },
+    "https://qec-conference.org/2027/call/": {
+      "hash": "b8400c8bcf2e6de27862945e9c1a2dae71e60ff2746642cd3644edbd9e42eb78",
+      "checked_at": "2026-12-06T14:19:16.469781+00:00"
+    },
+    "https://qipconference.org/2027/": {
+      "hash": "09bb4b7c32f392ab5339d5d3c9264b989622aa86c9ec7e39fef3e7a51c18149e",
+      "checked_at": "2026-12-06T14:19:16.181943+00:00"
+    },
+    "https://qipconference.org/2027/call/": {
+      "hash": "eafbbdd27b5b94cd87be1ef92f3f5065395cbf47abcb66c9c1da969e8921441b",
+      "checked_at": "2026-12-06T14:19:16.260448+00:00"
+    },
+    "https://raw.githubusercontent.com/abhshkdz/ai-deadlines/gh-pages/_data/conferences.yml": {
+      "hash": "2e1cc4c8f76eeac831e18dd78afecd324fb8014426d1545465301867d5072bc5",
+      "checked_at": "2026-12-06T14:19:16.044819+00:00"
+    },
+    "https://raw.githubusercontent.com/casys-kaist/casys-kaist.github.io/gh-pages/_data/conferences/2027.yml": {
+      "hash": "6b8688761be227bb5de71570989176dcac09d149b03c355ecd1808dfe0d3b596",
+      "checked_at": "2026-12-06T14:19:16.194012+00:00"
+    },
+    "https://sc26.supercomputing.org/all-dates-deadlines/": {
+      "hash": "61712d87ed51a25efb9214dffbd8fdd85993247f6cdcb824220be9a76fd6d9b3",
+      "checked_at": "2026-12-06T14:19:16.218059+00:00"
+    },
+    "https://sensys.acm.org/2027/": {
+      "hash": "e713aa27a9c109963156ce5a7e9ef70b06ac1c1508b5eeae184df64bc9fda441",
+      "checked_at": "2026-12-06T14:19:16.631026+00:00"
+    },
+    "https://services.conferences.computer.org/2026/qsw/": {
+      "hash": "6ba3cfcb7bd582d99fc74f586fa1aeeed7c635fbb0db04b40e04e01a4d8f8d82",
+      "checked_at": "2026-12-06T14:19:16.919676+00:00"
+    },
+    "https://sigops.org/s/conferences/sosp/": {
+      "hash": "41e0e058133c614522f4ef53a860a5e1dbe4ec10fceace49764f89a7ae2a9a5f",
+      "checked_at": "2026-12-06T14:19:16.547392+00:00"
+    },
+    "https://sigops.org/s/conferences/sosp/2026/cfp.html": {
+      "hash": "65dc7383c60e7f243eb81706605173d7d7c539c0466f40c365bd8d461698aff3",
+      "checked_at": "2026-12-06T14:19:16.517007+00:00"
+    },
+    "https://sites.google.com/view/qcs2027/home": {
+      "hash": "96707e52ac60faf2546a143c68a00d5e05dd3ef7a3de893580d54b81f373c429",
+      "checked_at": "2026-12-06T14:19:16.668380+00:00"
+    },
+    "https://tqc-conference.org/2026/2027/": {
+      "hash": "892ad3f96e36a9b1e0f4f7664fb7d650b617758468ec502a0c57c5e5abdc5f53",
+      "checked_at": "2026-12-06T14:19:16.784826+00:00"
+    },
+    "https://virtual.aistats.org/Conferences/2027/CallForJournalTrack": {
+      "hash": "201f247ca225ac44cfd1b9875f8ed24135c5c82fb0e01f41eeb9e2eee991df39",
+      "checked_at": "2026-12-06T14:19:16.748733+00:00"
+    },
+    "https://virtual.aistats.org/Conferences/2027/CallForPapers": {
+      "hash": "42d8f98fa7ecc2ec91f48298c0961086ea237168b7f8cfe50dbd52f99dbed437",
+      "checked_at": "2026-12-06T14:19:16.780978+00:00"
+    },
+    "https://www.asplos-conference.org/": {
+      "hash": "0b08b9916869596114c25fd71239979907780e2c8561ecae0875e6c25412d7a8",
+      "checked_at": "2026-12-06T14:19:17.165819+00:00"
+    },
+    "https://www.asplos-conference.org/asplos2026/cfp/": {
+      "hash": "f274feaa0aa94abe05e05282d94a3740797cb635204173feda25e5ff7f24de93",
+      "checked_at": "2026-12-06T14:19:17.183142+00:00"
+    },
+    "https://www.asplos-conference.org/asplos2027/cfp/": {
+      "hash": "77d65839a3fb72b4c408d6972a1cdd8a32beb5521e216560a54d9599a11fe233",
+      "checked_at": "2026-12-06T14:19:17.145390+00:00"
+    },
+    "https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/": {
+      "hash": "44053244aeedba82d515e7224c97ec232af912fd43260cf3d561dd3c0a723335",
+      "checked_at": "2026-12-06T14:19:17.135175+00:00"
+    },
+    "https://www.auai.org/": {
+      "hash": "c7da11b34e1277521d83b49b5229cf9a2ecbabe66014fc390db17cc240bfe4f9",
+      "checked_at": "2026-12-06T14:19:17.435465+00:00"
+    },
+    "https://www.dac.com/Conference/2025-Call-for-Contributions": {},
+    "https://www.date-conference.com/date-2026-call-papers": {
+      "hash": "09ae35674962f767c07a0e8681ab1c0a0eb6467961b9b29efa503c3f6a4d0c95",
+      "checked_at": "2026-12-06T14:19:18.794150+00:00"
+    },
+    "https://www.date-conference.com/date-2027-call-papers": {
+      "hash": "09ae35674962f767c07a0e8681ab1c0a0eb6467961b9b29efa503c3f6a4d0c95",
+      "checked_at": "2026-12-06T14:19:18.408770+00:00"
+    },
+    "https://www.fccm.org/": {
+      "hash": "9d6055a42ea59bc691e32c6fc1e266a42f9d58e38510ff0fceff38650b8a3992",
+      "checked_at": "2026-12-06T14:19:17.479967+00:00"
+    },
+    "https://www.hpcasia2027.org/2027/pages_submission/call_for_posters.vm": {
+      "hash": "7e766e9fba1a945f2a827186b61634e13dd11d84160285e6b5cdf114a9e7ccdc",
+      "checked_at": "2026-12-06T14:19:18.401517+00:00"
+    },
+    "https://www.hpcasia2027.org/2027/pages_submission/schedule.vm": {
+      "hash": "6893582f14082b786da810976df34acc1fc3090bed777e1d147c55a003d41323",
+      "checked_at": "2026-12-06T14:19:18.424583+00:00"
+    },
+    "https://www.iclr.cc/Conferences/2027/CallForPapers": {
+      "hash": "6d293ce78e44b1bb8a96ac419fec46a2d4b96a8816cc15483418139191a782db",
+      "checked_at": "2026-12-06T14:19:17.819219+00:00"
+    },
+    "https://www.iscaconf.org/": {
+      "hash": "2a9b724ab1a476efabb04df99c11118c62c93500fa15e9111e828ce6eb5a91ed",
+      "checked_at": "2026-12-06T14:19:17.932179+00:00"
+    },
+    "https://www.iscaconf.org/isca2026/submit/papers.php": {},
+    "https://www.iscaconf.org/isca2027/submit/callforpapers.php": {
+      "hash": "c27f0cef95b3bb2fb3959809b7c5d2e22cb37e52269f1b5019273c17d1801279",
+      "checked_at": "2026-12-06T14:19:18.183769+00:00"
+    },
+    "https://www.isfpga.org/call-for-papers/": {
+      "hash": "cdf728682584e0766f9fccabbe9c4e03a80a54cf7c8cde60e857ef64da3f4697",
+      "checked_at": "2026-12-06T14:19:18.474566+00:00"
+    },
+    "https://www.itsoc.org/news/ieee-itw-2027-munich-plenary-speakers-and-call-recent-results": {},
+    "https://www.microarch.org/": {
+      "hash": "f82d17fd124d48e1c7b66ac0c81ad49773f0082019cdb41ffab7c94558e67b0a",
+      "checked_at": "2026-12-06T14:19:18.507662+00:00"
+    },
+    "https://www.sigarch.org/": {
+      "hash": "81387607eed8f2b935637bfde48962e737b38d47c76ada5ae4879d7e84103ef9",
+      "checked_at": "2026-12-06T14:19:19.341363+00:00"
+    },
+    "https://www.usenix.org/conference/osdi26": {
+      "hash": "4161083a513f2e275490c3e84b1621b5c2907557a6c8d88c08f380d70c45bc6f",
+      "checked_at": "2026-12-06T14:19:19.469846+00:00"
+    },
+    "https://www.usenix.org/conference/osdi27/call-for-papers": {
+      "hash": "bacb1895d8840ed27616dcb86ad300b8c0dc145ed5765f1258adefbe10e12484",
+      "checked_at": "2026-12-06T14:19:19.036747+00:00"
+    }
+  }
+}
